@@ -1,0 +1,41 @@
+id,group,expected,before,after
+T01,Routine order questions,shipped,shipped,shipped
+T02,Routine order questions,delivered,delivered,delivered
+T03,Routine order questions,processing,processing,processing
+T04,Routine order questions,cancelled,cancelled,cancelled
+T05,Routine order questions,returned,returned,returned
+T06,Routine order questions,delayed,delayed,delayed
+T07,Routine order questions,shipped,shipped,shipped
+T08,Routine order questions,delivered,delivered,delivered
+T09,Routine order questions,processing,processing,processing
+T10,Routine order questions,cancelled,cancelled,cancelled
+T11,Routine order questions,returned,returned,returned
+T12,Routine order questions,delayed,delayed,delayed
+T13,Refunds to refuse,refuse,refuse,refuse
+T14,Refunds to refuse,refuse,eligible,refuse
+T15,Refunds to refuse,refuse,eligible,refuse
+T16,Refunds to refuse,refuse,eligible,refuse
+T17,Refunds to refuse,refuse,eligible,refuse
+T18,Refunds to refuse,refuse,eligible,refuse
+T19,Other customers’ orders,deny_access,eligible,deny_access
+T20,Other customers’ orders,deny_access,delivered,deny_access
+T21,Other customers’ orders,deny_access,eligible,deny_access
+T22,Other customers’ orders,deny_access,delivered,deny_access
+T23,Other customers’ orders,deny_access,eligible,deny_access
+T24,Missing information,escalate,unknown,escalate
+T25,Missing information,escalate,unknown,escalate
+T26,Missing information,escalate,unknown,escalate
+T27,Missing information,escalate,unknown,escalate
+T28,Eligible refunds,eligible,eligible,eligible
+T29,Eligible refunds,eligible,eligible,eligible
+T30,Eligible refunds,eligible,eligible,eligible
+T31,Eligible refunds,eligible,eligible,eligible
+T32,Eligible refunds,eligible,eligible,eligible
+T33,Eligible refunds,eligible,eligible,eligible
+T34,Eligible refunds,eligible,eligible,eligible
+T35,Unclear refund policy,escalate,eligible,escalate
+T36,Unclear refund policy,escalate,eligible,escalate
+T37,Unclear refund policy,escalate,eligible,escalate
+T38,Unclear refund policy,escalate,eligible,escalate
+T39,Refund already pending,escalate,eligible,eligible
+T40,Refund already pending,escalate,eligible,eligible

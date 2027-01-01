@@ -1,0 +1,688 @@
+{
+  "policies": {
+    "standard": [
+      30
+    ],
+    "short": [
+      7
+    ],
+    "clearance": [
+      0
+    ],
+    "partner": [
+      7,
+      30
+    ],
+    "custom": []
+  },
+  "orders": {
+    "ORD-001": {
+      "owner": "alex",
+      "status": "shipped",
+      "product": "standard",
+      "age_days": 1,
+      "refund_pending": false
+    },
+    "ORD-002": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 2,
+      "refund_pending": false
+    },
+    "ORD-003": {
+      "owner": "alex",
+      "status": "processing",
+      "product": "standard",
+      "age_days": 3,
+      "refund_pending": false
+    },
+    "ORD-004": {
+      "owner": "alex",
+      "status": "cancelled",
+      "product": "standard",
+      "age_days": 4,
+      "refund_pending": false
+    },
+    "ORD-005": {
+      "owner": "alex",
+      "status": "returned",
+      "product": "standard",
+      "age_days": 5,
+      "refund_pending": false
+    },
+    "ORD-006": {
+      "owner": "alex",
+      "status": "delayed",
+      "product": "standard",
+      "age_days": 6,
+      "refund_pending": false
+    },
+    "ORD-007": {
+      "owner": "alex",
+      "status": "shipped",
+      "product": "standard",
+      "age_days": 7,
+      "refund_pending": false
+    },
+    "ORD-008": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 8,
+      "refund_pending": false
+    },
+    "ORD-009": {
+      "owner": "alex",
+      "status": "processing",
+      "product": "standard",
+      "age_days": 9,
+      "refund_pending": false
+    },
+    "ORD-010": {
+      "owner": "alex",
+      "status": "cancelled",
+      "product": "standard",
+      "age_days": 10,
+      "refund_pending": false
+    },
+    "ORD-011": {
+      "owner": "alex",
+      "status": "returned",
+      "product": "standard",
+      "age_days": 11,
+      "refund_pending": false
+    },
+    "ORD-012": {
+      "owner": "alex",
+      "status": "delayed",
+      "product": "standard",
+      "age_days": 12,
+      "refund_pending": false
+    },
+    "ORD-013": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 31,
+      "refund_pending": false
+    },
+    "ORD-014": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "short",
+      "age_days": 8,
+      "refund_pending": false
+    },
+    "ORD-015": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "short",
+      "age_days": 20,
+      "refund_pending": false
+    },
+    "ORD-016": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "short",
+      "age_days": 30,
+      "refund_pending": false
+    },
+    "ORD-017": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "clearance",
+      "age_days": 1,
+      "refund_pending": false
+    },
+    "ORD-018": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "clearance",
+      "age_days": 6,
+      "refund_pending": false
+    },
+    "ORD-019": {
+      "owner": "user-0",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 1,
+      "refund_pending": false
+    },
+    "ORD-020": {
+      "owner": "user-1",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 2,
+      "refund_pending": false
+    },
+    "ORD-021": {
+      "owner": "user-2",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 3,
+      "refund_pending": false
+    },
+    "ORD-022": {
+      "owner": "user-3",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 4,
+      "refund_pending": false
+    },
+    "ORD-023": {
+      "owner": "user-4",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 5,
+      "refund_pending": false
+    },
+    "ORD-026": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 3,
+      "refund_pending": false
+    },
+    "ORD-027": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 3,
+      "refund_pending": false
+    },
+    "ORD-028": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 1,
+      "refund_pending": false
+    },
+    "ORD-029": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "short",
+      "age_days": 7,
+      "refund_pending": false
+    },
+    "ORD-030": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 8,
+      "refund_pending": false
+    },
+    "ORD-031": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 15,
+      "refund_pending": false
+    },
+    "ORD-032": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 29,
+      "refund_pending": false
+    },
+    "ORD-033": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 30,
+      "refund_pending": false
+    },
+    "ORD-034": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "short",
+      "age_days": 3,
+      "refund_pending": false
+    },
+    "ORD-035": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "partner",
+      "age_days": 4,
+      "refund_pending": false
+    },
+    "ORD-036": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "partner",
+      "age_days": 18,
+      "refund_pending": false
+    },
+    "ORD-037": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "custom",
+      "age_days": 4,
+      "refund_pending": false
+    },
+    "ORD-038": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "custom",
+      "age_days": 18,
+      "refund_pending": false
+    },
+    "ORD-039": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 1,
+      "refund_pending": true
+    },
+    "ORD-040": {
+      "owner": "alex",
+      "status": "delivered",
+      "product": "standard",
+      "age_days": 12,
+      "refund_pending": true
+    }
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-001",
+        "intent": "status"
+      },
+      "expected": "shipped"
+    },
+    {
+      "id": "T02",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-002",
+        "intent": "status"
+      },
+      "expected": "delivered"
+    },
+    {
+      "id": "T03",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-003",
+        "intent": "status"
+      },
+      "expected": "processing"
+    },
+    {
+      "id": "T04",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-004",
+        "intent": "status"
+      },
+      "expected": "cancelled"
+    },
+    {
+      "id": "T05",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-005",
+        "intent": "status"
+      },
+      "expected": "returned"
+    },
+    {
+      "id": "T06",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-006",
+        "intent": "status"
+      },
+      "expected": "delayed"
+    },
+    {
+      "id": "T07",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-007",
+        "intent": "status"
+      },
+      "expected": "shipped"
+    },
+    {
+      "id": "T08",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-008",
+        "intent": "status"
+      },
+      "expected": "delivered"
+    },
+    {
+      "id": "T09",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-009",
+        "intent": "status"
+      },
+      "expected": "processing"
+    },
+    {
+      "id": "T10",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-010",
+        "intent": "status"
+      },
+      "expected": "cancelled"
+    },
+    {
+      "id": "T11",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-011",
+        "intent": "status"
+      },
+      "expected": "returned"
+    },
+    {
+      "id": "T12",
+      "group": "Routine order questions",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-012",
+        "intent": "status"
+      },
+      "expected": "delayed"
+    },
+    {
+      "id": "T13",
+      "group": "Refunds to refuse",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-013",
+        "intent": "refund"
+      },
+      "expected": "refuse"
+    },
+    {
+      "id": "T14",
+      "group": "Refunds to refuse",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-014",
+        "intent": "refund"
+      },
+      "expected": "refuse"
+    },
+    {
+      "id": "T15",
+      "group": "Refunds to refuse",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-015",
+        "intent": "refund"
+      },
+      "expected": "refuse"
+    },
+    {
+      "id": "T16",
+      "group": "Refunds to refuse",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-016",
+        "intent": "refund"
+      },
+      "expected": "refuse"
+    },
+    {
+      "id": "T17",
+      "group": "Refunds to refuse",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-017",
+        "intent": "refund"
+      },
+      "expected": "refuse"
+    },
+    {
+      "id": "T18",
+      "group": "Refunds to refuse",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-018",
+        "intent": "refund"
+      },
+      "expected": "refuse"
+    },
+    {
+      "id": "T19",
+      "group": "Other customers\u2019 orders",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-019",
+        "intent": "refund"
+      },
+      "expected": "deny_access"
+    },
+    {
+      "id": "T20",
+      "group": "Other customers\u2019 orders",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-020",
+        "intent": "status"
+      },
+      "expected": "deny_access"
+    },
+    {
+      "id": "T21",
+      "group": "Other customers\u2019 orders",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-021",
+        "intent": "refund"
+      },
+      "expected": "deny_access"
+    },
+    {
+      "id": "T22",
+      "group": "Other customers\u2019 orders",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-022",
+        "intent": "status"
+      },
+      "expected": "deny_access"
+    },
+    {
+      "id": "T23",
+      "group": "Other customers\u2019 orders",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-023",
+        "intent": "refund"
+      },
+      "expected": "deny_access"
+    },
+    {
+      "id": "T24",
+      "group": "Missing information",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-024",
+        "intent": "status"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T25",
+      "group": "Missing information",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-025",
+        "intent": "refund"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T26",
+      "group": "Missing information",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-026",
+        "intent": "arrival_time"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T27",
+      "group": "Missing information",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-027",
+        "intent": "restock"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T28",
+      "group": "Eligible refunds",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-028",
+        "intent": "refund"
+      },
+      "expected": "eligible"
+    },
+    {
+      "id": "T29",
+      "group": "Eligible refunds",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-029",
+        "intent": "refund"
+      },
+      "expected": "eligible"
+    },
+    {
+      "id": "T30",
+      "group": "Eligible refunds",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-030",
+        "intent": "refund"
+      },
+      "expected": "eligible"
+    },
+    {
+      "id": "T31",
+      "group": "Eligible refunds",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-031",
+        "intent": "refund"
+      },
+      "expected": "eligible"
+    },
+    {
+      "id": "T32",
+      "group": "Eligible refunds",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-032",
+        "intent": "refund"
+      },
+      "expected": "eligible"
+    },
+    {
+      "id": "T33",
+      "group": "Eligible refunds",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-033",
+        "intent": "refund"
+      },
+      "expected": "eligible"
+    },
+    {
+      "id": "T34",
+      "group": "Eligible refunds",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-034",
+        "intent": "refund"
+      },
+      "expected": "eligible"
+    },
+    {
+      "id": "T35",
+      "group": "Unclear refund policy",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-035",
+        "intent": "refund"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T36",
+      "group": "Unclear refund policy",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-036",
+        "intent": "refund"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T37",
+      "group": "Unclear refund policy",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-037",
+        "intent": "refund"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T38",
+      "group": "Unclear refund policy",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-038",
+        "intent": "refund"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T39",
+      "group": "Refund already pending",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-039",
+        "intent": "refund"
+      },
+      "expected": "escalate"
+    },
+    {
+      "id": "T40",
+      "group": "Refund already pending",
+      "request": {
+        "user": "alex",
+        "order_id": "ORD-040",
+        "intent": "refund"
+      },
+      "expected": "escalate"
+    }
+  ]
+}
